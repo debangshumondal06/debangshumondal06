@@ -15,13 +15,13 @@
   />
 </p>
 
-- 🔭 I’m currently working on [ASCII-Studio](https://github.com/debangshumondal06/ASCII-Studio.git)
+- 🔭 I’m currently working on [Rig Lab](https://github.com/debangshumondal06/Rig_Lab.git)
 
 - 🌱 I’m currently learning **Frameworks, Backend, Frontend**
 
-- 🤝 I’m looking to collaborate on [DRONACHARYA](https://github.com/debangshumondal06/DRONACHARYA.git)
+- 🤝 I’m looking to collaborate on [M.E.G.A.N.](https://github.com/debangshumondal06/M.E.G.A.N.git)
 
-- 💬 Ask me about **html, python, C, SQL**
+- 💬 Ask me about **CODING**
 
 <h2 align="center">Connect with Me</h2>
 
